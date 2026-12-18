@@ -1,0 +1,17 @@
+{
+  "name": "str-competitive-moat-network-effects",
+  "displayName": "Evaluating Defensibility, Switching Costs, and Network Effects (Đánh giá lợi thế cạnh tranh bền vững, chi phí chuyển đổi và hiệu ứng mạng lưới)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-competitive-moat-network-effects",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Evaluating Defensibility, Switching Costs, and Network Effects | Đánh giá lợi thế cạnh tranh bền vững, chi phí chuyển đổi và hiệu ứng mạng lưới - Phân tích hào kinh tế cấu trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-competitive-moat-network-effects (Đánh giá lợi thế cạnh tranh bền vững, chi phí chuyển đổi và hiệu ứng mạng lưới) to my current task",
+    "Validate inputs and checklist for str-competitive-moat-network-effects"
+  ]
+}
